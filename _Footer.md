@@ -1,1 +1,1 @@
-_Work in progress._
+_This wiki is still under construction. If you feel that you can contribute, [please do so](https://github.com/xEcho1337/brain4j/issues/8)! Thanks._
