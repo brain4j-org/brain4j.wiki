@@ -10,7 +10,7 @@ If you haven't checked it yet, follow the [Installation Guide](https://github.co
 Create a basic model using Brain4J:
 
 ```java
-Sequentialmodel = new Sequential(
+Sequential model = new Sequential(
         new DenseLayer(2, Activations.LINEAR), // 2 Input neurons
         new DenseLayer(32, Activations.MISH), // 32 Hidden neurons
         new DenseLayer(32, Activations.MISH), // 32 Hidden neurons
