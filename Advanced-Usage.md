@@ -1,5 +1,15 @@
 This guide dives deeper into **Brain4J**, focusing on how to work efficiently with datasets, advanced training techniques, and utilizing GPU acceleration.
 
+## 💫 Using the progress bar
+
+During training brain4j offers a progress bar that can be easily activated.
+
+```java
+Brain4J.setLogging(true);
+```
+
+It's reccomended to put at the start of the program for compatibility.
+
 ## 🤖 Using SmartTrainer
 
 `SmartTrainer` automates training by handling batch updates, stopping conditions, and evaluation.
