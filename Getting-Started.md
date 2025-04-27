@@ -28,8 +28,8 @@ List<Sample> samples = new ArrayList<>();
 
 for (int x = 0; x < 2; x++) {
     for (int y = 0; y < 2; y++) {
-        Tensor input = Tensor.vector(x, y);
-        Tensor output = Tensor.vector(x ^ y);
+        Tensor input = Tensors.vector(x, y);
+        Tensor output = Tensors.vector(x ^ y);
 
         samples.add(new Sample(input, output));
     }
