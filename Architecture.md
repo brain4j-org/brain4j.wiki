@@ -24,3 +24,9 @@ To accelerate convergence and reduce training time, Brain4J supports dataset bat
 
 - **Pre-2.7 Behavior**: During each epoch, every sample in a batch would initiate a lightweight virtual thread. The system would wait for all propagations to complete before proceeding to the next batch.
 - **Post-2.7 Behavior**: With the introduction of tensorized operations, entire batches are now merged into a single tensor. The neural network processes the batch simultaneously, significantly improving computational efficiency and memory utilization.
+
+---
+
+## Next Steps
+
+Check out [[Contributing]]
