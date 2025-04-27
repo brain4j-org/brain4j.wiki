@@ -1,13 +1,13 @@
-## 📦 Requirements
+## Requirements
 
 Before installing Brain4J, make sure you have:
 
 - **Java 21+** installed on your system.
 - **Gradle** or **Maven** for dependency management.
 
-## ⚙️ Installation Methods
+## Installation Methods
 
-### 1️⃣ **Using Gradle**
+### **Using Gradle**
 
 Add the following to your `build.gradle` file:
 
@@ -22,7 +22,7 @@ dependencies {
 }
 ```
 
-### 2️⃣ **Using Maven**
+### **Using Maven**
 
 Add this to your pom.xml:
 
@@ -45,6 +45,6 @@ Add this to your pom.xml:
 
 Replace latest-version with the most recent release (2.7.1 as of 27/04/25)
 
-## 📚 Next Steps
+## Next Steps
 
-- Learn the Basics: Follow the [[Getting Started]] Guide
+Check out the [[Getting Started]] Guide
