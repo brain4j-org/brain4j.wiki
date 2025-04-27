@@ -55,4 +55,4 @@ System.out.println(evaluation.confusionMatrix());
 
 ## Next Steps
 
-Check out [[Advanced Usage]]!
+Check out [[Advanced Usage]]
