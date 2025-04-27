@@ -1,50 +1,5 @@
 This guide dives deeper into **Brain4J**, focusing on how to work efficiently with datasets, advanced training techniques, and utilizing GPU acceleration.
 
-## 📊 Working with DataSet
-
-The `DataSet` class is designed to manage your training data efficiently. You can split data into batches using `partition` and `partitionWithSize`.
-
-### 🔹 Creating Mini-Batches
-
-#### `partition(int batches)`
-Divides the dataset into a fixed number of batches.
-
-```java
-DataSet<DataRow> fullData = new DataSet<>();
-
-// Populate dataset with some sample data
-for (int i = 0; i < 100; i++) {
-    Vector input = Vector.random(5); // 5 input features
-    Vector output = Vector.of(Math.random());
-
-    fullData.add(new DataRow(input, output));
-}
-
-// Split data into 10 batches
-fullData.partition(10);
-
-// Access batches
-List<List<DataRow>> batches = fullData.getPartitions();
-```
-
-#### `partitionWithSize(int batchSize)`
-Splits the dataset into batches of a given size.
-
-```java
-// Create batches with 16 samples each
-fullData.partitionWithSize(16);
-
-// Access batches
-List<List<DataRow>> batches = fullData.getPartitions();
-```
-
-### 🔹 Shuffling Data
-Before training, it's good practice to shuffle the dataset to improve learning.
-
-```java
-fullData.shuffle();
-```
-
 ## 🤖 Using SmartTrainer
 
 `SmartTrainer` automates training by handling batch updates, stopping conditions, and evaluation.
@@ -52,28 +7,27 @@ fullData.shuffle();
 ### 🔹 Basic Usage
 
 ```java
-SmartTrainer trainer = new SmartTrainer(0.95, 5); // Learning rate decay 0.95, evaluate every 5 epochs
+// Learning rate decay 0.95, evaluate every 5 epochs
+SmartTrainer trainer = new SmartTrainer(0.95, 5);
 
-// Train until loss < 0.01, also if the difference between the current loss and
-// the last loss exceeds the tollerance (0.001 here), the learning rate is decreased
-trainer.start(model, fullData, 0.01, 0.001);
+// Train until loss < 0.01
+trainer.start(model, dataSource, 0.01);
 ```
 
 ### 🔹 Training for a Fixed Number of Epochs
 
 ```java
-trainer.startFor(model, fullData, 1000); // Train for 1000 epochs
+trainer.startFor(model, dataSource, 1000); // Train for 1000 epochs
 ```
 
 ### 🔹 Monitoring Training Progress
 You can add listeners to track the training process in real time.
 
 ```java
-private static class ExampleListener extends TrainListener<DataRow> {
-
+private static class ExampleListener extends TrainListener {
     @Override
-    public void onEvaluated(DataSet<DataRow> dataSet, int epoch, double loss, long took) {
-         System.out.print("\rEpoch " + epoch + " loss: " + loss + " took " + (took / 1e6) + " ms");
+    public void onEvaluated(ListDataSource dataSource, EvaluationResult evaluation, int epoch, long took) {
+         System.out.print("\rEpoch " + epoch + " loss: " + evaluation.loss() + " took " + (took / 1e6) + " ms");
     }
 }
 trainer.addListener(new ExampleListener());
@@ -89,19 +43,19 @@ Tensors are N-dimensional arrays that can represent scalars (0D), vectors (1D), 
 
 ```java
 // Create a 2D tensor (matrix)
-Tensor matrix = TensorFactory.matrix(3, 4); // 3x4 matrix
+Tensor matrix = Tensors.matrix(3, 4); // 3x4 matrix
 
 // Create a 3D tensor
-Tensor tensor3D = TensorFactory.create(2, 3, 4); // shape [2,3,4]
+Tensor tensor3D = Tensors.create(2, 3, 4); // shape [2,3,4]
 
 // Create tensors with initial values
-Tensor ones = TensorFactory.ones(2, 2); // 2x2 matrix filled with 1.0
-Tensor zeros = TensorFactory.zeros(3, 3); // 3x3 matrix filled with 0.0
-Tensor random = TensorFactory.random(2, 3); // 2x3 matrix with random values
+Tensor ones = Tensors.ones(2, 2); // 2x2 matrix filled with 1.0
+Tensor zeros = Tensors.zeros(3, 3); // 3x3 matrix filled with 0.0
+Tensor random = Tensors.random(2, 3); // 2x3 matrix with random values
 
 // Create from existing data
 float[] data = {1.0f, 2.0f, 3.0f, 4.0f};
-Tensor fromData = TensorFactory.of(new int[]{2, 2}, data); // Creates a 2x2 tensor
+Tensor fromData = Tensors.of(new int[]{2, 2}, data); // Creates a 2x2 tensor
 ```
 
 ### 🔹 GPU Acceleration
@@ -113,13 +67,13 @@ Brain4J can automatically use GPU acceleration for tensor operations when availa
 boolean gpuAvailable = TensorGPU.isGpuAvailable();
 
 // Check if GPU is currently being used
-boolean usingGPU = TensorFactory.isUsingGPU();
+boolean usingGPU = Tensors.isUsingGPU();
 
 // Enable GPU if available
-TensorFactory.useGPUIfAvailable();
+Brain4J.useGPUIfAvailable();
 
 // Force CPU usage (even if GPU is available)
-TensorFactory.forceCPU();
+Brain4J.forceCPU();
 
 // Remember to release GPU resources when done
 TensorGPU.releaseGPUResources();
