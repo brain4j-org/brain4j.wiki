@@ -51,6 +51,8 @@ EvaluationResult evaluation = model.evaluate(dataSource);
 System.out.println(evaluation.confusionMatrix());
 ```
 
+---
+
 ## Next Steps
 
 Check out [[Advanced Usage]]!
