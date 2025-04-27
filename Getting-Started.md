@@ -1,12 +1,12 @@
 This guide will walk you through the basic features of **Brain4J**, from setting up your first model to making predictions.
 
-## 🏗️ Creating Your First Model
+## Creating Your First Model
 Let's create a simple model to simulate the XOR operator.
 
-### 1️⃣ Set Up Your Project
+### Set Up Your Project
 If you haven't checked it yet, follow the [Installation Guide](https://github.com/xEcho1337/brain4j/wiki/Installation).
 
-### 2️⃣ Initialize a Model
+### Initialize a Model
 Create a basic model using Brain4J:
 
 ```java
@@ -20,7 +20,7 @@ Model model = new Sequential(
 model.compile(Loss.BINARY_CROSS_ENTROPY, new AdamW(0.1));
 ```
 
-### 3️⃣ Train the Model
+### Train the Model
 To train the model we need some data, for the XOR we can generate it:
 
 ```java
@@ -42,7 +42,7 @@ ListDataSource dataSource = new ListDataSource(samples, false, 4);
 model.fit(dataSource, 50, 10);
 ```
 
-### 4️⃣ Make Predictions and Evaluation
+### Make Predictions and Evaluation
 Once trained, you can use the model to make predictions.
 
 ```java
@@ -51,6 +51,6 @@ EvaluationResult evaluation = model.evaluate(dataSource);
 System.out.println(evaluation.confusionMatrix());
 ```
 
-## 📚 Next Steps
+## Next Steps
 
-- Explore Features: Check out [[Advanced Usage]]
+Check out [[Advanced Usage]]!
