@@ -45,6 +45,8 @@ Add this to your pom.xml:
 
 Replace latest-version with the most recent release (2.7.1 as of 27/04/25)
 
+---
+
 ## Next Steps
 
 Check out [[Getting Started]]
