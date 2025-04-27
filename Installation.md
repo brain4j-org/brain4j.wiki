@@ -18,7 +18,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.xEcho1337:brain4j:latest-version'
+    implementation 'com.github.xEcho1337:brain4j-core:latest-version'
 }
 ```
 
@@ -37,7 +37,7 @@ Add this to your pom.xml:
 <dependencies>
     <dependency>
         <groupId>com.github.xEcho1337</groupId>
-        <artifactId>brain4j</artifactId>
+        <artifactId>brain4j-core</artifactId>
         <version>latest-version</version>
     </dependency>
 </dependencies>
