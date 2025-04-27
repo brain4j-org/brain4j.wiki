@@ -38,8 +38,8 @@ for (int x = 0; x < 2; x++) {
 // Samples, no shuffle, 4 of batch size
 ListDataSource dataSource = new ListDataSource(samples, false, 4);
 
-// Fit the model for 1000 epoches
-model.fit(dataSource, 1000);
+// Fit the model for 50 epoches, evaluate every 10
+model.fit(dataSource, 50, 10);
 ```
 
 ### 4️⃣ Make Predictions and Evaluation
