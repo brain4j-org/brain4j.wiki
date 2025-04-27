@@ -10,32 +10,36 @@ If you haven't checked it yet, follow the [Installation Guide](https://github.co
 Create a basic model using Brain4J:
 
 ```java
-Sequential model = new Sequential(
+Model model = new Sequential(
         new DenseLayer(2, Activations.LINEAR), // 2 Input neurons
         new DenseLayer(32, Activations.MISH), // 32 Hidden neurons
         new DenseLayer(32, Activations.MISH), // 32 Hidden neurons
         new DenseLayer(1, Activations.SIGMOID) // 1 Output neuron for classification
 );
 
-model.compile(LossFunctions.BINARY_CROSS_ENTROPY, new Adam(0.1));
+model.compile(Loss.BINARY_CROSS_ENTROPY, new AdamW(0.1));
 ```
 
 ### 3️⃣ Train the Model
 To train the model we need some data, for the XOR we can generate it:
 
 ```java
-DataSet<DataRow> dataSet = new DataSet<>();
+List<Sample> samples = new ArrayList<>();
 
 for (int x = 0; x < 2; x++) {
     for (int y = 0; y < 2; y++) {
-        int output = x ^ y;
+        Tensor input = Tensor.vector(x, y);
+        Tensor output = Tensor.vector(x ^ y);
 
-        dataSet.add(new DataRow(Vector.of(x, y), Vector.of(output)));
+        samples.add(new Sample(input, output));
     }
 }
 
+// Samples, no shuffle, 4 of batch size
+ListDataSource dataSource = new ListDataSource(samples, false, 4);
+
 // Fit the model for 1000 epoches
-model.fit(dataSet, 1000);
+model.fit(dataSource, 1000);
 ```
 
 ### 4️⃣ Make Predictions and Evaluation
@@ -43,10 +47,7 @@ Once trained, you can use the model to make predictions.
 
 ```java
 // You can evaluate the model like this
-EvaluationResult evaluation = model.evaluate(dataSet);
-double loss = model.loss(dataSet);
-
-System.out.println("Loss: " + loss);
+EvaluationResult evaluation = model.evaluate(dataSource);
 System.out.println(evaluation.confusionMatrix());
 ```
 
