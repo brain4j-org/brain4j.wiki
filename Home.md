@@ -1,6 +1,8 @@
 ## Introduction
 Brain4J is a lightweight, minimal, and flexible Java library designed to simplify the creation, training and usage of machine learning models. It provides an efficient and simple approach to integrating AI into your Java applications, without unnecessary complexity.
 
+---
+
 ## Why Use Brain4J?
 
 - You need a **lightweight** ML library that runs efficiently on Java.
