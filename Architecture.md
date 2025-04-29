@@ -12,9 +12,10 @@ The project is now organized into two primary modules:
 
 Starting from version 2.7, all model parameters (including weights and biases) are now managed through `Tensor` objects rather than being encapsulated in higher-level abstractions like `Synapse` or `Neuron`.  
 This transition brings notable advantages:
-- Improved flexibility and modularity.
+- Reduces RAM usage
+- Improves flexibility and modularity.
 - Better support for GPU and parallel computing.
-- Enhanced scalability for large models.
+- Enhances scalability for large models.
 
 ---
 
