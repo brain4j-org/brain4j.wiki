@@ -1,6 +1,6 @@
 This guide dives deeper into **Brain4J**, focusing on how to work efficiently with datasets, advanced training techniques, and utilizing GPU acceleration.
 
-## 💫 Using the progress bar
+## Using the progress bar
 
 During training brain4j offers a progress bar that can be easily activated.
 
@@ -10,7 +10,7 @@ Brain4J.setLogging(true);
 
 It's reccomended to put at the start of the program for compatibility.
 
-## 🤖 Using SmartTrainer
+## Using SmartTrainer
 
 `SmartTrainer` automates training by handling batch updates, stopping conditions, and evaluation.
 
@@ -43,7 +43,7 @@ private static class ExampleListener extends TrainListener {
 trainer.addListener(new ExampleListener());
 ```
 
-## 🧠 Using Tensors and GPU Acceleration
+## Using Tensors and GPU Acceleration
 
 Brain4J now supports hardware-accelerated neural network operations through its tensor system. Tensors replace traditional matrices and vectors, providing multidimensional data structures optimized for neural network operations.
 
@@ -113,6 +113,6 @@ Tensor reshaped = tensor.reshape(3, 4);
 Tensor transposed = matrix.transpose();
 ```
 
-## 📚 Next Steps
+## Next Steps
 
-- Use cases: Check out [[Examples & Use Cases]]
+Check out [[Examples & Use Cases]]
