@@ -1,20 +1,42 @@
 ## What is a benchmark?
 
-A benchmark is a test used to measure the performance of a system. Below are listed some benchmarks with different datasets.
+A benchmark is a standardized test used to measure and compare the performance of systems or components. In the context of neural networks, benchmarks help us evaluate:
 
-## MNIST DataSet
+- **Speed**: How quickly the model processes data
+- **Accuracy**: How well the model performs its intended task
+- **Efficiency**: How the model utilizes available resources
 
-A collection of 60.000 images of hand-written digits. Ran on CPU with 32 GB of RAM.
+## MNIST Dataset Benchmarks
 
-- Batch size: 128
-- Epoches: 50
-- Parameters: 110.170
-- MLP: 784 `LINEAR` -> 128 `RELU` -> 64 `RELU` -> 10 `SOFTMAX`
+The MNIST dataset is a collection of 60,000 grayscale images of handwritten digits (0-9), commonly used as a standard benchmark in machine learning.
 
-| Framework  | Processor | Time per epoch (s) | Accuracy |
-|------------|-----------|--------------------|----------|
-| Brain4J    | i5-8400   | ~3,04              | 96,08%   |
-| TensorFlow | i5-8400   | ~2,31              | 93.99%   |
-| PyTorch    | i5-8400   | TODO               | N/D      |
+### Model Configuration
 
-_Work in progress_
+- **Batch size**: 128
+- **Epochs**: 50
+- **Parameters**: 110,170
+- **Architecture**: MLP with layers
+  - 784 (Input) → **LINEAR** →
+  - 128 → **RELU** →
+  - 64 → **RELU** →
+  - 10 (Output) → **SOFTMAX**
+
+### Results by Hardware Configuration
+
+#### Intel i5-8400 with 32GB@?MHz DDR? RAM (performed by [xEcho1337](https://github.com/xecho1337))
+
+| Framework  | Time per epoch (s) | Accuracy |
+|------------|--------------------|----------|
+| Brain4J    | ~3.04              | 96.08%   |
+| TensorFlow | ~2.31              | 93.99%   |
+| PyTorch    | *Pending*          | *N/A*    |
+
+#### AMD Ryzen 9 9500X with 32GB@3600MHz DDR4 RAM (performed by [Adversing](https://github.com/Adversing))
+
+| Framework  | Time per epoch (s) | Accuracy  |
+|------------|--------------------|-----------|
+| Brain4J    | *Pending*          | *N/A*     |
+| TensorFlow | *Pending*          | *N/A*     |
+| PyTorch    | *Pending*          | *N/A*     |
+
+> **Note**: This benchmark page is a work in progress. Additional frameworks, hardware configurations, and datasets will be added in future updates.
