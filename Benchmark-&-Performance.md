@@ -17,9 +17,9 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 - **Parameters**: 110,170
 - **Optimizer**: AdamW (0.01 learning rate, default decay)
 - **Architecture**: MLP with layers
-  - 784 (Input) → **LINEAR** →
-  - 128 → **RELU** →
-  - 64 → **RELU** →
+  - 784 (Input) → **LINEAR**
+  - 128 → **RELU**
+  - 64 → **RELU**
   - 10 (Output) → **SOFTMAX**
 
 ### Results by Hardware Configuration
