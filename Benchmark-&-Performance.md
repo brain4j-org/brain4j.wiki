@@ -39,4 +39,12 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 | TensorFlow | *Pending*          | *N/A*     |
 | PyTorch    | *Pending*          | *N/A*     |
 
+#### MacBook Air M3 2024 with 16GB@3200MHz LPDDR5 RAM (performed by [xEcho1337](https://github.com/xecho1337))
+
+| Framework  | Time per epoch (s) | Accuracy |
+|------------|--------------------|----------|
+| Brain4J    | ~1.27              | 96.12%   |
+| TensorFlow | *Pending*          | *N/A*    |
+| PyTorch    | ~0.49              | 97.66%    |
+
 > **Note**: This benchmark page is a work in progress. Additional frameworks, hardware configurations, and datasets will be added in future updates.
