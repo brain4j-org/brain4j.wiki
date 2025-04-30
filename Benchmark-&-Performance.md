@@ -24,7 +24,7 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 
 ### Results by Hardware Configuration
 
-#### Intel i5-8400 with 32GB@?MHz DDR? RAM (performed by [xEcho1337](https://github.com/xecho1337))
+#### Intel i5-8400 with 32GB@2667MHz DDR4 RAM (performed by [xEcho1337](https://github.com/xecho1337))
 
 | Framework  | Time per epoch (s) | Accuracy |
 |------------|--------------------|----------|
