@@ -24,7 +24,7 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 
 ### Results by Hardware Configuration
 
-#### Intel i5-8400 with 32GB@2667MHz DDR4 RAM (performed by [xEcho1337](https://github.com/xecho1337))
+#### Intel i5-8400 with 32GB DDR4 @ 2667MHz RAM (performed by [xEcho1337](https://github.com/xecho1337))
 
 | Framework  | Time per epoch (s) | Accuracy |
 |------------|--------------------|----------|
@@ -32,7 +32,7 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 | TensorFlow | ~0.86              | 97.75%   |
 | PyTorch    | ~1.39              | 98.08%    |
 
-#### AMD Ryzen 9 9500X with 32GB@3600MHz DDR4 RAM (performed by [Adversing](https://github.com/Adversing))
+#### AMD Ryzen 9 9500X with 32GB DDR4 @ 3600MHz RAM (performed by [Adversing](https://github.com/Adversing))
 
 | Framework  | Time per epoch (s) | Accuracy  |
 |------------|--------------------|-----------|
@@ -40,12 +40,20 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 | TensorFlow | *Pending*          | *N/A*     |
 | PyTorch    | *Pending*          | *N/A*     |
 
-#### MacBook Air M3 2024 with 16GB@3200MHz LPDDR5 RAM (performed by [xEcho1337](https://github.com/xecho1337))
+#### MacBook Air M3 2024 with 16GB LPDDR5 @ 3200MHz RAM (performed by [xEcho1337](https://github.com/xecho1337))
 
 | Framework  | Time per epoch (s) | Accuracy |
 |------------|--------------------|----------|
 | Brain4J    | ~1.27              | 96.12%   |
 | TensorFlow | *Pending*          | *N/A*    |
-| PyTorch    | ~0.49              | 97.66%    |
+| PyTorch    | ~0.49              | 97.66%   |
+
+#### Intel i7-13700k with 32GB DDR5 @ 7200Mhz RAM (performed by [RaynLegends](https://github.com/RaynLegends))
+
+| Framework  | Time per epoch (s) | Accuracy  |
+|------------|--------------------|-----------|
+| Brain4J    | ~1.71              | 96.06%    |
+| TensorFlow | *Pending*          | *N/A*     |
+| PyTorch    | *Pending*          | *N/A*     |
 
 > **Note**: This benchmark page is a work in progress. Additional frameworks, hardware configurations, and datasets will be added in future updates.
