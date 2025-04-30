@@ -54,6 +54,6 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 |------------|--------------------|-----------|
 | Brain4J    | ~1.71              | 96.06%    |
 | TensorFlow | ~0.64              | 96.79%    |
-| PyTorch    | *Pending*          | *N/A*     |
+| PyTorch    | ~1.43              | 97.70%     |
 
 > **Note**: This benchmark page is a work in progress. Additional frameworks, hardware configurations, and datasets will be added in future updates.
