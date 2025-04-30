@@ -29,8 +29,8 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 | Framework  | Time per epoch (s) | Accuracy |
 |------------|--------------------|----------|
 | Brain4J    | ~3.04              | 96.08%   |
-| TensorFlow | ~2.31              | 93.99%   |
-| PyTorch    | *Pending*          | *N/A*    |
+| TensorFlow | ~0.86              | 97.75%   |
+| PyTorch    | ~1.39              | 98.08%    |
 
 #### AMD Ryzen 9 9500X with 32GB@3600MHz DDR4 RAM (performed by [Adversing](https://github.com/Adversing))
 
