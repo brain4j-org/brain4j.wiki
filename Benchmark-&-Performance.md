@@ -29,16 +29,17 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 | Framework  | Time per epoch (s) | Accuracy |
 |------------|--------------------|----------|
 | Brain4J    | ~3.04              | 96.08%   |
+| DL4J       | ~3.71              | 97.39%   |
 | TensorFlow | ~0.86              | 97.75%   |
-| PyTorch    | ~1.39              | 98.08%    |
+| PyTorch    | ~1.39              | 98.08%   |
 
 #### AMD Ryzen 9 9500X with 32GB DDR4 @ 3600MHz RAM (performed by [Adversing](https://github.com/Adversing))
 
-| Framework  | Time per epoch (s) | Accuracy  |
-|------------|--------------------|-----------|
-| Brain4J    | *Pending*          | *N/A*     |
-| TensorFlow | *Pending*          | *N/A*     |
-| PyTorch    | *Pending*          | *N/A*     |
+| Framework  | Time per epoch (s) | Accuracy |
+|------------|--------------------|----------|
+| Brain4J    | *Pending*          | *N/A*    |
+| TensorFlow | *Pending*          | *N/A*    |
+| PyTorch    | *Pending*          | *N/A*    |
 
 #### MacBook Air M3 2024 with 16GB LPDDR5 @ 3200MHz RAM (performed by [xEcho1337](https://github.com/xecho1337))
 
@@ -50,10 +51,10 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 
 #### Intel i7-13700k with 32GB DDR5 @ 7200Mhz RAM (performed by [RaynLegends](https://github.com/RaynLegends))
 
-| Framework  | Time per epoch (s) | Accuracy  |
-|------------|--------------------|-----------|
-| Brain4J    | ~1.71              | 96.06%    |
-| TensorFlow | ~0.64              | 96.79%    |
-| PyTorch    | ~1.43              | 97.70%     |
+| Framework  | Time per epoch (s) | Accuracy |
+|------------|--------------------|----------|
+| Brain4J    | ~1.71              | 96.06%   |
+| TensorFlow | ~0.64              | 96.79%   |
+| PyTorch    | ~1.43              | 97.70%   |
 
 > **Note**: This benchmark page is a work in progress. Additional frameworks, hardware configurations, and datasets will be added in future updates.
