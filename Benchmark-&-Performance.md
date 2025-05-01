@@ -28,37 +28,37 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 
 #### Intel i5-8400 with 32GB DDR4 @ 2667MHz RAM (performed by [xEcho1337](https://github.com/xecho1337))
 
-| Framework  | Time per epoch (s) | Accuracy |
-|------------|--------------------|----------|
-| Brain4J    | ~3.45              | 97.61%   |
-| DL4J       | ~3.71              | 97.39%   |
-| TensorFlow | ~0.86              | 97.75%   |
-| PyTorch    | ~1.39              | 98.08%   |
+| Framework      | Seconds per epoch | Accuracy |
+|----------------|-------------------|----------|
+| Brain4J        | ~3.45             | 97.61%   |
+| DL4J           | ~3.71             | 97.39%   |
+| TensorFlow     | ~0.86             | 97.75%   |
+| PyTorch        | ~1.39             | 98.08%   |
 
 #### AMD Ryzen 9 5900X with 32GB DDR4 @ 3600MHz RAM (performed by [Adversing](https://github.com/Adversing))
 
-| Framework  | Time per epoch (s) | Accuracy |
-|------------|--------------------|----------|
-| Brain4J    | *Pending*          | *N/A*    |
-| TensorFlow | *Pending*          | *N/A*    |
-| PyTorch    | *Pending*          | *N/A*    |
+| Framework      | Seconds per epoch | Accuracy |
+|----------------|-------------------|----------|
+| Brain4J        | *Pending*         | *N/A*    |
+| TensorFlow     | *Pending*         | *N/A*    |
+| PyTorch        | *Pending*         | *N/A*    |
 
 #### MacBook Air M3 2024 with 16GB LPDDR5 @ 3200MHz RAM (performed by [xEcho1337](https://github.com/xecho1337))
 
-| Framework  | Time per epoch (s) | Accuracy |
-|------------|--------------------|----------|
-| Brain4J    | ~1.27              | 96.12%   |
-| TensorFlow | *Pending*          | *N/A*    |
-| PyTorch    | ~0.49              | 97.66%   |
+| Framework      | Seconds per epoch | Accuracy |
+|----------------|-------------------|----------|
+| Brain4J        | ~1.27             | 96.12%   |
+| TensorFlow     | *Pending*         | *N/A*    |
+| PyTorch        | ~0.49             | 97.66%   |
 
 #### Intel i7-13700k with 32GB DDR5 @ 7200Mhz RAM (performed by [RaynLegends](https://github.com/RaynLegends))
 
-| Framework      | Time per epoch (s) | Accuracy |
-|----------------|--------------------|----------|
-| Brain4J (SIMD) | ~0.92              | 97.52%   |
-| Brain4J        | ~1.20              | 97.55%   |
-| DeepLearning4J | ~2.92              | 97.37%   |
-| TensorFlow     | ~0.62              | 97.44%   |
-| PyTorch        | ~1.11              | 96.83%   |
+| Framework      | Seconds per epoch | Accuracy |
+|----------------|-------------------|----------|
+| Brain4J (SIMD) | ~0.92             | 97.52%   |
+| Brain4J        | ~1.20             | 97.55%   |
+| DeepLearning4J | ~2.92             | 97.37%   |
+| TensorFlow     | ~0.62             | 97.44%   |
+| PyTorch        | ~1.11             | 96.83%   |
 
 > **Note**: This benchmark page is a work in progress. Additional frameworks, hardware configurations, and datasets will be added in future updates.
