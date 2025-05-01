@@ -24,4 +24,4 @@ To accelerate convergence and reduce training time, Brain4J supports dataset bat
 
 ## Next Steps
 
-Check out [[Contributing]]
+Check out [[Examples & Use Cases]]
