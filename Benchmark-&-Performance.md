@@ -65,3 +65,7 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 | PyTorch        | ~1.11             | 96.83%   |
 
 > **Note**: This benchmark page is a work in progress. Additional frameworks, hardware configurations, and datasets will be added in future updates.
+
+## Next Steps
+
+Check out [[Architecture]]
