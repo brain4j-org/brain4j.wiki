@@ -51,10 +51,11 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 
 #### Intel i7-13700k with 32GB DDR5 @ 7200Mhz RAM (performed by [RaynLegends](https://github.com/RaynLegends))
 
-| Framework  | Time per epoch (s) | Accuracy |
-|------------|--------------------|----------|
-| Brain4J    | ~1.71              | 96.06%   |
-| TensorFlow | ~0.64              | 96.79%   |
-| PyTorch    | ~1.43              | 97.70%   |
+| Framework      | Time per epoch (s) | Accuracy |
+|----------------|--------------------|----------|
+| Brain4J (SIMD) | ~0.92              | 97.52%   |
+| Brain4J        | ~1.20              | 97.55%   |
+| TensorFlow     | ~0.62              | 97.44%   |
+| PyTorch        | ~1.11              | 96.83%   |
 
 > **Note**: This benchmark page is a work in progress. Additional frameworks, hardware configurations, and datasets will be added in future updates.
