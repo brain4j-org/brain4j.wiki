@@ -9,9 +9,9 @@ Brain4J is a fast, lightweight, minimal, and flexible Java library designed to s
 
 ## Next Steps
 
-- **Install Brain4J**: Follow the [Installation Guide](https://github.com/xEcho1337/brain4j/wiki/Installation).
-- **Start Using Brain4J**: Learn the basics with the [Getting Started Guide](https://github.com/xEcho1337/brain4j/wiki/Getting-Started).
-- **Explore Advanced Features**: Check out the [Advanced Usage](https://github.com/xEcho1337/brain4j/wiki/Advanced-Usage) section.
+- **Install Brain4J**: Follow the [Installation Guide](https://github.com/brain4j-org/brain4j/wiki/Installation).
+- **Start Using Brain4J**: Learn the basics with the [Getting Started Guide](https://github.com/brain4j-org/brain4j/wiki/Getting-Started).
+- **Explore Advanced Features**: Check out the [Advanced Usage](https://github.com/brain4j-org/brain4j/wiki/Advanced-Usage) section.
 
 ## Useful Links
 - [GitHub Repository](https://github.com/brain4j-org/brain4j)
@@ -20,4 +20,4 @@ Brain4J is a fast, lightweight, minimal, and flexible Java library designed to s
 - [Contact](https://github.com/brain4j-org/brain4j/wiki/Contact)
 
 ## Contribute
-Brain4J is an open-source project. If you would like to contribute, check out the [Contributing Guide](https://github.com/xEcho1337/brain4j/wiki/Contributing).
+Brain4J is an open-source project. If you would like to contribute, check out the [Contributing Guide](https://github.com/brain4j-org/brain4j/wiki/Contributing).
