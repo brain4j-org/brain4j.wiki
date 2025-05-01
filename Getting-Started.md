@@ -53,7 +53,7 @@ System.out.println(evaluation.confusionMatrix());
 
 Additionally, if you have test data, you can have Brain4J evaluate the model on it:
 
-```
+```java
 ListDataSource trainSource = ...;
 ListDataSource testSource = ...;
 
