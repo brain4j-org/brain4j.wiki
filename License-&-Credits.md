@@ -9,6 +9,7 @@ This project is developed and maintained by [xEcho1337](https://github.com/xEcho
 Special thanks to the following contributors:
 
 - [Adversing](https://github.com/Adversing) for his contributions to the project regarding the mathematical tools of the library.
+- [RaynLegends](https://github.com/RaynLegends) for SIMD support using Java Vector API and benchmarks.
 
 We also acknowledge the use of the following libraries and resources:
 
