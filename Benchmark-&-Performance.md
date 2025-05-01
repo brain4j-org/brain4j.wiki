@@ -10,6 +10,8 @@ A benchmark is a standardized test used to measure and compare the performance o
 
 The MNIST dataset is a collection of 60,000 grayscale images of handwritten digits (0-9), commonly used as a standard benchmark in machine learning.
 
+**Disclaimer:** Benchmarks involving the SIMD variant of Brain4J refer to version 2.8.
+
 ### Model Configuration
 
 - **Batch size**: 128
