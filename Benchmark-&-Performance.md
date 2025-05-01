@@ -51,7 +51,7 @@ The MNIST dataset is a collection of 60,000 grayscale images of handwritten digi
 | Brain4J (SIMD) | ~0.78             | 97.66%   |
 | Brain4J        | ~1.29             | 97.62%   |
 | DeepLearning4J | ~2.15             | 97.25%   |
-| TensorFlow     | *Pending*         | *N/A*    |
+| TensorFlow     | ~0.44             | 97.37%   |
 | PyTorch        | ~0.37             | 97.62%   |
 
 #### Intel i7-13700k with 32GB DDR5 @ 7200Mhz RAM (performed by [RaynLegends](https://github.com/RaynLegends))
