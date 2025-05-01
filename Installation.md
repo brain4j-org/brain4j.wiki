@@ -20,7 +20,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.xEcho1337:brain4j-core:latest-version'
+    implementation 'com.github.brain4j-org:brain4j-core:latest-version'
 }
 ```
 
