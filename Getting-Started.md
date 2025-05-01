@@ -51,7 +51,15 @@ EvaluationResult evaluation = model.evaluate(dataSource);
 System.out.println(evaluation.confusionMatrix());
 ```
 
----
+Additionally, if you have test data, you can have Brain4J evaluate the model on it:
+
+```
+ListDataSource trainSource = ...;
+ListDataSource testSource = ...;
+
+// Trains with trainSource, evaluates with testSource
+model.fit(trainSource, testSource, 50, 10);
+```
 
 ## Next Steps
 
