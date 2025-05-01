@@ -38,7 +38,7 @@ Add this to your pom.xml:
 
 <dependencies>
     <dependency>
-        <groupId>com.github.xEcho1337</groupId>
+        <groupId>com.github.brain4j-org</groupId>
         <artifactId>brain4j-core</artifactId>
         <version>latest-version</version>
     </dependency>
