@@ -115,4 +115,4 @@ Tensor transposed = matrix.transpose();
 
 ## Next Steps
 
-Check out [[Examples & Use Cases]]
+Check out [[Using SIMD]]
