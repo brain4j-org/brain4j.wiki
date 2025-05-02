@@ -19,6 +19,7 @@ repositories {
 
 dependencies {
     implementation 'com.github.brain4j-org.brain4j:brain4j-core:latest-version'
+    implementation 'com.github.brain4j-org.brain4j:brain4j-math:latest-version'
 }
 ```
 
@@ -38,6 +39,11 @@ Add this to your pom.xml:
     <dependency>
         <groupId>com.github.brain4j-org.brain4j</groupId>
         <artifactId>brain4j-core</artifactId>
+        <version>latest-version</version>
+    </dependency>
+    <dependency>
+        <groupId>com.github.brain4j-org.brain4j</groupId>
+        <artifactId>brain4j-math</artifactId>
         <version>latest-version</version>
     </dependency>
 </dependencies>
