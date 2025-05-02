@@ -18,7 +18,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.brain4j-org:brain4j-core:latest-version'
+    implementation 'com.github.brain4j-org.brain4j:brain4j-core:latest-version'
 }
 ```
 
