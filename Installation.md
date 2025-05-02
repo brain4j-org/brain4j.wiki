@@ -36,7 +36,7 @@ Add this to your pom.xml:
 
 <dependencies>
     <dependency>
-        <groupId>com.github.brain4j-org</groupId>
+        <groupId>com.github.brain4j-org.brain4j</groupId>
         <artifactId>brain4j-core</artifactId>
         <version>latest-version</version>
     </dependency>
