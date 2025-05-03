@@ -1,5 +1,3 @@
-## Using SIMD
-
 Starting from version 2.8, Brain4J includes SIMD (Single Instruction, Multiple Data) support via the [Java Vector API (JEP 448)](https://openjdk.org/jeps/448). This enables significant performance improvements by leveraging hardware-level parallelism.
 
 For technical details and implementation discussions, refer to the related [pull request](https://github.com/brain4j-org/brain4j/pull/15).
