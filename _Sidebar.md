@@ -7,6 +7,7 @@
 * [[Using SIMD]]
 * [[Benchmark & Performance]]
 * [[Architecture]]
+* [[Optimizing Inference]]
 * [[Examples & Use Cases]]
 * [[Contributing]]
 * [[FAQ & Troubleshooting]]
