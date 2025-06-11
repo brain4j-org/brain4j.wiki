@@ -49,7 +49,7 @@ Add this to your pom.xml:
 </dependencies>
 ```
 
-Replace latest-version with the most recent release (2.8.0 as of 01/05/25)
+Replace latest-version with the most recent release (2.9.0 as of 04/06/25)
 
 ## Next Steps
 
