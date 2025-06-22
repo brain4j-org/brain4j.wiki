@@ -18,8 +18,8 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.brain4j-org.brain4j:brain4j-core:latest-version'
-    implementation 'com.github.brain4j-org.brain4j:brain4j-math:latest-version'
+    implementation 'com.github.brain4j-org.brain4j:brain4j-core:2.9.1'
+    implementation 'com.github.brain4j-org.brain4j:brain4j-math:2.9.1'
 }
 ```
 
@@ -39,17 +39,15 @@ Add this to your pom.xml:
     <dependency>
         <groupId>com.github.brain4j-org.brain4j</groupId>
         <artifactId>brain4j-core</artifactId>
-        <version>latest-version</version>
+        <version>2.9.1</version>
     </dependency>
     <dependency>
         <groupId>com.github.brain4j-org.brain4j</groupId>
         <artifactId>brain4j-math</artifactId>
-        <version>latest-version</version>
+        <version>2.9.1</version>
     </dependency>
 </dependencies>
 ```
-
-Replace latest-version with the most recent release (2.9.0 as of 04/06/25)
 
 ## Next Steps
 
