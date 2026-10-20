@@ -1,3 +1,7 @@
+# Moved
+
+With Brain4J 3.0, we moved the documentation to [here](https://wiki.brain4j.org). This wiki stays available for legacy use and will not be updated, since it applies to 2.9.
+
 ## Introduction
 Brain4J is a fast, lightweight, minimal, and flexible Java library designed to simplify the creation, training and usage of machine learning models. It provides an efficient and simple approach to integrating AI into your Java applications, without unnecessary complexity.
 
